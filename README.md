@@ -49,6 +49,9 @@ The repository is organized progressively according to the topics covered during
 - **7. Orbital Motion with Velocity Verlet**
   [25/11 Tutoring](Tutoraggio_25.11) — A Sun–Earth gravitational simulation using the velocity Verlet method and the `Vec2D` class, with distances in astronomical units, time in years, and an animated visualization of the orbit.
 
+- **8. Partial Differential Equations and Numba Acceleration**
+  [02/12 Tutoring](Tutoraggio_02.12) — One-dimensional heat diffusion using the FTCS method, with Dirichlet and Neumann boundary conditions and an exponential fit of the maximum temperature. Includes a Jacobi solver for the two-dimensional Poisson equation with a point charge, Python/Numba and C implementations, 2D and 3D potential visualizations, and a Python/Numba performance comparison.
+
 _... More to come ..._
 
 ## Feedback and Support
